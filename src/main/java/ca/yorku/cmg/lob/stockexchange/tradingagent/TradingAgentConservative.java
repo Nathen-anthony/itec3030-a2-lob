@@ -37,4 +37,5 @@ public class TradingAgentConservative extends TradingAgent {
 		}
     }
 
-}
+	
+	}
